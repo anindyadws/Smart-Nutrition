@@ -13,7 +13,11 @@
         android:usesCleartextTraffic="true">
 
         <!-- Orang 1 -->
-        <activity android:name=".auth.SplashActivity" android:exported="true">
+        <activity android:name=".auth.SplashActivity" android:exported="false" />
+
+        <activity
+            android:name=".dashboard.DashboardActivity"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -25,7 +29,6 @@
         <activity android:name=".profile.EditProfileActivity" />
 
         <!-- Orang 2 -->
-        <activity android:name=".dashboard.DashboardActivity" />
         <activity android:name=".children.ChildListActivity" />
         <activity android:name=".children.ChildDetailActivity" />
         <activity android:name=".children.ChildFormActivity" />

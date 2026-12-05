@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7FAF7"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Detail Data Anak"
+            android:textColor="#245C36"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Informasi lengkap anak"
+            android:textColor="#477354"
+            android:textSize="14sp"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nama Anak"
+            android:textColor="#15803D"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvDetailName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="-"
+            android:textColor="#245C36"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:background="#DCFCE7"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tanggal Lahir"
+            android:textColor="#15803D"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvDetailBirthDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="-"
+            android:textColor="#245C36"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="#DCFCE7"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jenis Kelamin"
+            android:textColor="#15803D"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvDetailGender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="-"
+            android:textColor="#245C36"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="#DCFCE7"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Berat Badan"
+            android:textColor="#15803D"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvDetailWeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="- kg"
+            android:textColor="#245C36"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="#DCFCE7"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tinggi Badan"
+            android:textColor="#15803D"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvDetailHeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="- cm"
+            android:textColor="#245C36"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="#DCFCE7"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnEditChild"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Edit Data Anak"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#16A34A"/>
+
+        <Button
+            android:id="@+id/btnDeleteChild"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Hapus Data Anak"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#DC2626"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+</ScrollView>
