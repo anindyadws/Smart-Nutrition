@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna utama -->
+    <color name="primary">#7A9E7E</color>        <!-- hijau sage -->
+    <color name="primary_dark">#5C7F60</color>   <!-- sage tua -->
+    <color name="secondary">#E8A87C</color>      <!-- peach -->
+
+    <!-- Latar krem -->
+    <color name="background">#FAF6EE</color>     <!-- krem terang -->
+    <color name="surface">#FFFDF8</color>        <!-- kartu/putih gading -->
+    <color name="cream_dark">#EFE6D6</color>     <!-- garis & pembatas -->
+
+    <!-- Teks -->
+    <color name="text_primary">#3E3A35</color>   <!-- cokelat gelap -->
+    <color name="text_secondary">#8A8178</color> <!-- cokelat abu -->
+
+    <!-- Status gizi -->
+    <color name="status_normal">#6BAF73</color>
+    <color name="status_warning">#E9B44C</color>
+    <color name="status_danger">#D9695F</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
