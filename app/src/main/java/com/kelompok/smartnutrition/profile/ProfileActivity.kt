@@ -45,17 +45,25 @@ class ProfileActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_profile)
 
+        // Menghubungkan komponen tampilan
         tvInitial = findViewById(R.id.tvProfileInitial)
         tvName = findViewById(R.id.tvProfileName)
         tvEmail = findViewById(R.id.tvProfileEmail)
         tvFullName = findViewById(R.id.tvFullName)
         tvFullEmail = findViewById(R.id.tvFullEmail)
 
+        // Mengambil data profil
         userName = intent.getStringExtra("user_name") ?: userName
         userEmail = intent.getStringExtra("user_email") ?: userEmail
 
         displayProfile()
 
+        // Tombol Kembali
+        findViewById<Button>(R.id.btnBack).setOnClickListener {
+            finish()
+        }
+
+        // Tombol Edit Profil
         findViewById<Button>(R.id.btnEditProfile).setOnClickListener {
 
             val editIntent = Intent(this, EditProfileActivity::class.java).apply {
@@ -66,6 +74,7 @@ class ProfileActivity : AppCompatActivity() {
             editProfileLauncher.launch(editIntent)
         }
 
+        // Tombol Logout
         findViewById<Button>(R.id.btnLogout).setOnClickListener {
             Toast.makeText(
                 this,
@@ -75,6 +84,7 @@ class ProfileActivity : AppCompatActivity() {
         }
     }
 
+    // Menampilkan data profil
     private fun displayProfile() {
         tvInitial.text = userName.firstOrNull()?.uppercase() ?: "U"
         tvName.text = userName
